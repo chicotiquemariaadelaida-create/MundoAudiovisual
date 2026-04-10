@@ -1,0 +1,167 @@
+@charset "utf-8";
+* {
+	padding: 0;
+	margin: 0;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+#contenedor {
+	width: 1200px;
+	height: 900px;
+	background-color: #D3CDC9;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+
+
+
+
+#contenedor #primerafoto {
+	width: 1200px;
+	height: 100px;
+	color: #FFFFFF;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+	line-height: 100px;
+	text-align: center;
+	text-shadow: 0px 6px #1F1919;
+	background-image: url(../Imagenes/51917.jpg);
+	background-position: center center;
+	background-size: cover;
+}
+#contenedor #segundafoto {
+	width: 1200px;
+	height: 100px;
+	color: #FFFFFF;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+	line-height: 100px;
+	text-align: center;
+	text-shadow: 0px 6px #1F1919;
+	background-image: url(../imagenes/18332.jpg);
+	background-position: center center;
+	background-size: cover;
+}
+#contenedor #tercerafoto {
+	width: 1200px;
+	height: 100px;
+	color: #FFFFFF;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+	line-height: 100px;
+	text-align: center;
+	text-shadow: 0px 6px #1F1919;
+	background-image: url(../imagenes/20260327_152426341_iOS.jpg);
+	background-position: center center;
+	background-size: cover;
+}
+
+
+
+#contenedor nav {
+	width: 1200px;
+	height: 30px;
+	float: left;
+	background-color: #FBFBFB;
+	line-height: 30px;
+}
+#contenedor nav ul {
+	list-style-type: none;
+}
+nav ul li {
+	width: 100px;
+	height: 30px;
+	float: left;
+	margin-left: 20px;
+	color: #FFFFFF;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+}
+ul li a {
+	text-decoration: none;
+	color: #000000;
+	text-align: center;
+}
+ul li a:hover  {
+	color: #FFFFFF;
+}
+
+
+#contenedor main {
+	width: 1200px;
+	height: 670px;
+	float: left;
+	text-align: center;
+}
+
+
+#contenedor main section {
+	width: 600px;
+	height: 670px;
+	float: left;
+}
+#contenedor main section2 {
+	width: 600px;
+	height: 670px;
+	float: left;
+}
+
+
+main section article {
+	width: 600px;
+	height: 335px;
+	float: left;
+	padding-top: 10px;
+	padding-right: px;
+	padding-left: 10px;
+	padding-bottom: 10px;
+	text-align: center;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+	font-size: 20px;
+	margin: 10;
+}
+#colorysonido div h3 {
+}
+
+#tecnica div h2 {
+	margin-top: 11px;
+	margin-right: 11px;
+	margin-left: 11px;
+	margin-bottom: 11px;
+	color: #5E4D4E;
+	font-size: 28px;
+	text-align: center;
+	text-decoration: none;
+}
+
+
+
+
+#artfoto1   {
+	background-image: url(../Imagenes/primerarticulo.jpg);
+	background-position: center center;
+	background-size: cover;
+}
+
+section article h2 {
+	margin-top: 20px;
+	margin-right: 20px;
+	margin-left: 20px;
+	margin-bottom: 20px;
+	color: #5E4D4E;
+	font-size: 28px;
+	text-align: center;
+	text-decoration: none;
+}
+section article video {
+	display: block !important;
+	width: 90% !important;
+	height: auto !important;
+	margin: 40px;
+	padding: 40px;
+}
+
+#contenedor footer {
+	width: 1200px;
+	height: 100px;
+	float: left;
+	background-color: #323232;
+}
